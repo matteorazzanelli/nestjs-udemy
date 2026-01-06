@@ -12,4 +12,7 @@ export const typeOrmConfig = registerAs('database', ():TypeOrmModuleOptions => (
   database: process.env.DB_DATABASE,
   // entities: [__dirname + '/../**/*.entity.{js,ts}'],
   synchronize: Boolean(process.env.DB_SYNC || false),
+  ssl: {
+    rejectUnauthorized: false,
+  },
 }))

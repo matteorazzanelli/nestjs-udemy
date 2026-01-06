@@ -9,7 +9,7 @@ export interface AuthConfig {
 
 export const authConfig = registerAs('auth', (): AuthConfig => ({
   jwt: {
-    secret: process.env.JWT_SECRET as string, // since it is required
+    secret: process.env.JWT_TOKEN as string, // since it is required
     expiresIn: process.env.JWT_EXPIRES_IN ?? '60m',
   }
 }))
